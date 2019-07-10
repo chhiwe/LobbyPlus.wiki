@@ -1,4 +1,4 @@
-There are 5 items i the hotbar, of every player:
+There are 5 items in the hotbar, of every player:
 
 
 The thirst, lets you hide/show all players on the server for the user.
